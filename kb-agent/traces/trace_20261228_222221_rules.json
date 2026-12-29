@@ -1,0 +1,32 @@
+{
+  "goal": "Який рецепт борщу?",
+  "decider": "rules",
+  "stop_reason": "finish",
+  "steps": 2,
+  "llm_calls": 2,
+  "actions": 1,
+  "embedding_calls": 1,
+  "final_answer": "У базі знань немає нотаток, достатньо близьких до запиту (NOT_FOUND).",
+  "trace": [
+    {
+      "step": 1,
+      "action": "search_knowledge",
+      "arguments": {
+        "query": "Який рецепт борщу?"
+      },
+      "decision_summary": "Rule: search the knowledge base with the goal text.",
+      "observation": "NOT_FOUND: no notes closer than 0.47 for query 'Який рецепт борщу?' (best distance: 0.478).",
+      "seconds": 0.16
+    },
+    {
+      "step": 2,
+      "action": "finish",
+      "arguments": {
+        "answer": "У базі знань немає нотаток, достатньо близьких до запиту (NOT_FOUND)."
+      },
+      "decision_summary": "Rule: the search returned NOT_FOUND.",
+      "observation": null,
+      "seconds": 0.0
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "goal": "Що означають літери INVEST?",
+  "decider": "rules",
+  "stop_reason": "finish",
+  "steps": 3,
+  "llm_calls": 3,
+  "actions": 2,
+  "embedding_calls": 1,
+  "final_answer": "Знайдені фрагменти бази знань:\n- Білл Вейк (2003) запропонував чек-лист INVEST для якісної історії: Independent (незалежна), Negotiable (обговорювана), Valuable (цінна), Estimable (оцінювана), Small (невелика), Testable (перевірювана). Велику історію (е [[User story#Чек-лист INVEST]]",
+  "trace": [
+    {
+      "step": 1,
+      "action": "search_knowledge",
+      "arguments": {
+        "query": "Що означають літери INVEST?"
+      },
+      "decision_summary": "Rule: search the knowledge base with the goal text.",
+      "observation": "<fragment source=\"[[User story#Чек-лист INVEST]]\" path=\"Специфікація/User story.md\" distance=\"0.430\">\nБілл Вейк (2003) запропонував чек-лист INVEST для якісної історії: Independent (незалежна), Negotiable (обговорювана), Valuable (цінна), Estimable (оцінювана), Small (невелика), Testable (перевірювана). Велику історію (епік) розбивають на менші.\n</fragment>",
+      "seconds": 0.15
+    },
+    {
+      "step": 2,
+      "action": "read_note",
+      "arguments": {
+        "path": "Специфікація/User story.md"
+      },
+      "decision_summary": "Rule: read the note of the best fragment.",
+      "observation": "<note source=\"[[User story]]\" path=\"Специфікація/User story.md\" tags=\"специфікація, user-story, agile\" links=\"Use case, User story чи use case, Критерії приймання та Gherkin\">\n# User story\n\nІсторія користувача (user story) – короткий опис можливості системи з погляду користувача. Це не повна специфікація, а запрошення до розмови. Частіше за все історію пишуть за шаблоном команди Connextra: «Як <роль>, я хочу <дія>, щоб <цінність>».\n\n## Три C\n\nРон Джеффріс (2001) описав історію трьома складниками. Card – коротка картка з текстом історії. Conversation – обговорення деталей між командою і замовником. Confirmation – критерії приймання, за якими перевіряють, що історію реалізовано. Критерії приймання описані в нотатці Критерії приймання та Gherkin.\n\n## Чек-лист INVEST\n\nБілл Вейк (2003) запропонував чек-лист INVEST для якісної історії: Independent (незалежна), Negotiable (обговорювана), Valuable (цінна), Estimable (оцінювана), Small (невелика), Testable (перевірювана). Велику історію (епік) розбивають на менші.\n\n## Коли історія недостатня\n\nСкладні сценарії з багатьма розгалуженнями в історію погано вміщуються. Для них краще підходить Use case. Порівняння двох форматів – у нотатці User story чи use case.\n</note>",
+      "seconds": 0.0
+    },
+    {
+      "step": 3,
+      "action": "finish",
+      "arguments": {
+        "answer": "Знайдені фрагменти бази знань:\n- Білл Вейк (2003) запропонував чек-лист INVEST для якісної історії: Independent (незалежна), Negotiable (обговорювана), Valuable (цінна), Estimable (оцінювана), Small (невелика), Testable (перевірювана). Велику історію (е [[User story#Чек-лист INVEST]]"
+      },
+      "decision_summary": "Rule: fragments and the full note have been observed.",
+      "observation": null,
+      "seconds": 0.0
+    }
+  ]
+}
